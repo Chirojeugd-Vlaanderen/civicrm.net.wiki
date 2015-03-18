@@ -4,6 +4,6 @@ Your program must have access to Chiro.CiviCrm.Api.dll and Chiro.CiviCrm.Behavio
 
 My examples use a little library called ServiceHelper, that calls a generic WCF service if the service contract and the WCF configuration are present. There are probably better and more efficient ways to call the service, but I leave it to you to find your preferred way.
 
-You can clone the source code for ServiceHelper from http://develop.chiro.be:3000/servicehelper-git.git. This library is nothing special, as you will see when you browse the source code. Some more information (in Dutch) is available on the [projects website](https://develop.chiro.be:3000/projects/servicehelper).
+You can clone the source code for ServiceHelper from http://websites.chiro.be/servicehelper-git.git. This library is nothing special, as you will see when you browse the source code. Some more information (in Dutch) is available on the [projects website](https://develop.chiro.be:3000/projects/servicehelper).
 
 **(work in progress)**
