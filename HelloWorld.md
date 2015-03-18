@@ -1,3 +1,5 @@
+# The Hello World application
+
 Create a new console application. Install [Json.Net](http://www.newtonsoft.com/json) for your project using NuGet. Chiro.CiviCrm.Wcf was built with Json.Net 6.0.7, but it also works with 6.0.8, and maybe later versions as well.
 
 Your program must have access to Chiro.CiviCrm.Api.dll and Chiro.CiviCrm.BehaviourExtension.dll. The easiest way to do this, is to clone the repository (or download the released version), and add the source code of those two projects to your solution.
