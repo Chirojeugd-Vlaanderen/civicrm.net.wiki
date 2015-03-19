@@ -1,0 +1,1 @@
+All texts in this wiki are under [CC-BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/). Source code in the wiki is under [version 2.0 of the Apache license](http://www.apache.org/licenses/LICENSE-2.0).
