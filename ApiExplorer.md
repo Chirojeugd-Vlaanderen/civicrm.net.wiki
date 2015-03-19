@@ -1,0 +1,1 @@
+If you have a user with lots of permissions on your CiviCRM site, then you can use a handy tool to send commands directly to the API: the CiviCRM API explorer. You can find it on https://server.example.org/civicrm/api/explorer.
