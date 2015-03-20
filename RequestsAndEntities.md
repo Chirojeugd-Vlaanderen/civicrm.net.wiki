@@ -11,6 +11,7 @@ civicrm.net supports these entities:
 * Im
 * Phone
 * Website
+* LocBlock
 
 If you want to address the API, you send a request. Depending on the method you call, the result will be one entity or a result that contains zero or more entities.
 
