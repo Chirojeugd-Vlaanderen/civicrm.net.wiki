@@ -1,8 +1,12 @@
 # The Hello World application
 
+## Creating the application
+
 Create a new console application. Install [Json.Net](http://www.newtonsoft.com/json) for your project using NuGet. Chiro.CiviCrm.Wcf was built with Json.Net 6.0.7, but it also works with 6.0.8, and maybe later versions as well.
 
 Your program must have access to Chiro.CiviCrm.Api.dll and Chiro.CiviCrm.BehaviourExtension.dll. The easiest way to do this, is to clone the repository (or download the released version), and add the source code of those two projects to your solution.
+
+## Configure api access and WCF
 
 Create a settings file for your project, and define the settings ApiKey and SiteKey. ApiKey must get the key from your API user, SiteKey is the site of the key CiviCRM instance.
 
@@ -52,7 +56,11 @@ Open 'App.Config', and add this WCF-configuration:
       </client>
     </system.serviceModel>
 
-You'll have to change the endpoint address according to the location of your CiviCRM instance. Once you've done that, this program should run: (Make sure that a contact exists with the external ID you are looking for.)
+You'll have to change the endpoint address according to the location of your CiviCRM instance.
+
+## Hello world!
+
+Once you've done all this, the program code below should run: (Make sure that a contact exists with the external ID you are looking for.)
 
     using System;
     using System.Diagnostics;
@@ -114,3 +122,7 @@ You'll have to change the endpoint address according to the location of your Civ
             }
         }
     }
+
+## Increase the maximum API response size
+
+If you want to retrieve a lot of data using the API (for example, information about 50 contacts), then you should add a `maxReceivedMessageSize` attribute to your binding. E.g. `maxReceivedMessageSize = "200000"`. By default, WCF will throw an exception if the response exceeds 65535 bytes.
