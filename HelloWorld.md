@@ -125,4 +125,4 @@ Once you've done all this, the program code below should run: (Make sure that a 
 
 ## Increase the maximum API response size
 
-If you want to retrieve a lot of data using the API (for example, information about 50 contacts), then you should add a `maxReceivedMessageSize` attribute to your binding. E.g. `maxReceivedMessageSize = "200000"`. By default, WCF will throw an exception if the response exceeds 65535 bytes.
+If you want to retrieve a lot of data using the API (for example, information about 50 contacts), then you should add a `maxReceivedMessageSize` attribute to your binding in the config file. E.g. `maxReceivedMessageSize = "200000"`. By default, WCF will throw an exception if the response exceeds 65535 bytes.
