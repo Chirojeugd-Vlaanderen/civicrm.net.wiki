@@ -67,3 +67,18 @@ If you send this request to `ContactGetSingle`, the resulting contact will have 
             }
         }
     }
+
+## More fine grained chained calls
+
+If you send a chained call to the API, you send two (or more) requests. In the example above, the second request was empty, but you could do something more specific. This example gets a contact and all memberships with `MembershipTypeId` 2:
+
+            var request = new ContactRequest
+            {
+                ExternalIdentifier = "60115",
+                MembershipGetRequest = new MembershipRequest
+                {
+                    MembershipTypeId = (int)2
+                }
+            };
+
+This kind of filtering only works if the nested request is a 'real' request (contact, membership, event, relationship, address); it does not work for 'EntityRequests', like e-mail and phone. (See [[RequestsAndEntities]].)
