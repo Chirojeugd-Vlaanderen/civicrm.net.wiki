@@ -23,6 +23,7 @@ This project enables access to the CiviCRM API from a .NET application through [
 * [Chaining: Multiple requests in one call](Chaining)
 * [Filtering the results](Filters)
 * [Control which information is returned](ReturnFields)
+* [Ways to handle custom fields](CustomFields)
 
 ## Examples
 
