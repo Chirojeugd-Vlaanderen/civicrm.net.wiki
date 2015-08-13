@@ -1,10 +1,8 @@
 # civicrm.net
 
-This project enables access to the CiviCRM API from a .NET application through [Windows communciation Foundation](https://msdn.microsoft.com/en-us/library/ms731082%28v=vs.110%29.aspx).
+This project enables access to the CiviCRM API from a .NET application through [Windows Communciation Foundation](https://msdn.microsoft.com/en-us/library/ms731082%28v=vs.110%29.aspx).
 
-## Before you begin
-
-* [Patching CiviCRM 4.5](Patches)
+It should work with CiviCRM 4.7 or later. You could run it on CiviCRM 4.5 and 4.6, but then you'll probably need to patch your CiviCRM instance. You can contact https://github.com/johanv for more info about that.
 
 ## Getting started
 
